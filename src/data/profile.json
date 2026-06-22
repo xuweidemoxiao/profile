@@ -1,0 +1,68 @@
+{
+  "baseInfo": {
+    "name": "陈煜",
+    "age": "21",
+    "phone": "13424308332",
+    "email": "3123004159@qq.com",
+    "major": "数据结构、面向对象程序设计、Web前端开发技术、算法设计与分析、数据库原理与应用、计算机网络、操作系统等",
+    "award": "蓝桥杯全国软件和信息技术专业人才大赛省三等奖、CET4",
+    "personalIntro": "一个热爱开发的全栈开发学习者，喜欢探索各种新的技术栈，更新自己的知识库，能够独立完成前端组件化开发与页面重构，开发过程中积极使用各种AI工具，如 ChatGPT、Claude、Gemini等辅助开发。个人具备良好的代码规范与文档编写习惯，责任心强，有良好的团队沟通与协作能力，能够快速融入团队工作。"
+  },
+  "skills": [
+    {
+      "title": "⚙️前端基础",
+      "intro": "熟练运用 HTML5，CSS3，熟悉 JavaScript 及 ES6+ 新特性，理解作用域链、闭包、Promise等概念。了解 TypeScript 。",
+      "color": "#1ab5e0"
+    },
+    {
+      "title": "🎨React",
+      "intro": "掌握 React 核心技术栈与常用Hooks，熟悉路由权限及状态管理，能够独立完成前端组件化开发与页面重构。",
+      "color": "#cb4f9e"
+    },
+    {
+      "title": "🧩Vue",
+      "intro": "掌握 Vue 2/Vue 3 框架，熟悉 Pinia 状态管理、Vue Router 路由配置、组件通信等，具备组件化项目开发能力",
+      "color": "#5bd377"
+    },
+    {
+      "title": "🚀 前后端交互",
+      "intro": "具备完整的前后端交互能力，熟悉 Axios 封装，了解请求拦截器、响应拦截器及相关配置，能够处理异步请求与响应。",
+      "color": "#accb4f"
+    },
+    {
+      "title": "🔧 开发工具使用",
+      "intro": "熟悉 Git 版本控制，有团队项目合作经验，了解 Webpack 与 Vite 等前端构建工具，具备前端工程化项目开发能力。",
+      "color": "#888888"
+    },
+    {
+      "title": "📍 地图与位置服务",
+      "intro": "了解百度地图 API 的调用与数据处理，有一定的地图开发经验，能够实现地图展示、位置定位、路径规划等基本功能。",
+      "color": "#d7a12d"
+    },
+    {
+      "title": "🧰 其他",
+      "intro": "熟悉各种 UI 组件库，如 DaisyUI、Material UI、Ant Design 等，并且熟悉Tailwind CSS，能够快速搭建响应式前端界面",
+      "color": "#6c5ce7"
+    }
+  ],
+  "projects": [
+    {
+      "title": "学生成绩管理平台",
+      "link": "https://github.com/xuweidemoxiao/student-management",
+      "intro": "从零开始独立开发全栈学生与成绩管理平台，负责身份验证、核心业务逻辑和前端用户界面组件的端到端开发。 利用 Supabase Auth 实现基于角色的访问控制（RBAC），为教师和学生账户配置独立的数据视图与操作权限。 使用 Tailwind CSS 和 DaisyUI 设计响应式前端界面，内置自定义的深色/浅色主题切换功能及交互式管理仪表盘。 采用 Jotai atoms 构建轻量级全局状态管理方案，高效处理复杂的多标签搜索条件、用户会话状态和列表过滤机制。 引入 TanStack React Query 优化学生名单与成绩记录的异步数据获取、数据变更（Mutation）及分页逻辑，有效减少冗余 API 请求并提升渲染性能。 借助 Supabase Storage 搭建安全的文件上传与云端渲染流水线，实现用户个人资料头像的自定义和实时更新。 结合 React Hook Form 与 Yup 构建身份验证工作流（注册/登录），并执行严格的前端表单校验以确保密码复杂度等安全合规要求",
+      "color": "#1ab5e0"
+    },
+    {
+      "title": "移动端旅游系统前端开发",
+      "link": "https://github.com/xuweidemoxiao/trip-system",
+      "intro": "基于 Vue 3 核心生态开发的移动端房屋租赁与预订 Web 应用。项目涵盖首页房源推荐、城市定位切换、日期区间搜索、房源详情（含配套设施、评价、房东信息及周边地图）等核心业务模块。 前端架构与模块化状态管理： 采用 Vue 3 <script setup> 语法进行组件式开发，利用 Pinia 对城市定位、首页列表、日期筛选等全局核心数据进行模块化状态管理，实现跨组件的高效通信与数据流转。 网络请求深度封装与全局交互控制： 面向对象二次封装 Axios 请求类，结合配置请求与响应拦截器，联动 Pinia 的 isLoading 状态自动接管全局全屏 Loading 动画的显隐，统一处理网络延迟时的用户交互体验。 自定义 Hook 提取与滚动性能优化： 抽象视图层逻辑，借助 underscore 的节流函数（Throttle）封装自定义 useScroll Hook，精确监听各组件的页面滚动位置，成功实现首页长列表的防抖触底分页加载（无限滚动）以及顶部搜索栏的动态吸顶渐变展示。 复杂 UI 组件定制与业务集成： 深度整合 Vant UI 库解决移动端复杂交互，使用 van-index-bar 构建按拼音首字母索引的城市分组列表；使用 van-calendar 处理入离店日期范围选择与停留天数动态计算；使用 van-swipe 开发支持按图片类别自定义指示器与分组的详情页轮播图。 第三方地图服务与原生位置 API 接入： 引入百度地图原生 API (BMapGL) 渲染详情页地图，并根据动态传入的经纬度生成房源坐标锚点；结合 HTML5 Geolocation API 实现用户当前地理位置的快速定位获取。 路由控制与视图状态缓存： 配置 Vue-Router 构建单页路由跳转，通过配置路由的 meta.hideTabbar 属性动态控制全局底部导航的显隐；在 App.vue 中结合 <keep-alive> 对首页等高频访问视图进行状态缓存，配合 onActivated 生命周期恢复滚动位置，大幅优化视图切换渲染性能",
+      "color": "#5bd377"
+    },
+    {
+      "title": "仿爱彼迎旅行平台前端开发",
+      "link": "https://github.com/xuweidemoxiao/airbnb",
+      "intro": "基于 React 生态体系开发的房屋预订平台前端系统，整体设计风格偏向MUI，实现首页多维度房源展示、分类按需加载与动态交互等核心业务模块。 组件化与性能优化： 采用 React Hooks 与函数式组件进行开发，全量使用 React.memo 包裹组件以规避不必要的重新渲染，提升页面响应速度。 现代状态管理架构： 引入 Redux Toolkit 构建全局状态管理，使用 createAsyncThunk 统一接管异步网络请求（如折扣房源、高分房源获取），实现 UI 渲染与复杂业务逻辑的彻底解耦。 网络层深度封装： 基于面向对象思想，对 Axios 进行二次封装（CYRequest 类），统一配置 BaseURL、超时时间及响应拦截器，规范化前端与后端的 API 交互标准。 高级 UI 与交互开发： 独立封装底层 ScrollView 轮播/滑动组件，通过精确计算 DOM 元素的 offsetLeft 与可视区域宽度，实现平滑的水平溢出滚动与按钮动态显隐控制。 CSS-in-JS 样式隔离： 全局采用 Styled-components 管理组件样式，结合 ThemeProvider 注入全局主题色（Primary/Secondary Color）和混合样式（Mixin），根绝了 CSS 类名冲突问题。 路由与工程化设计： 抽离统一的路由表文件，使用 useRoutes 动态渲染组件，并结合模块化的目录结构（Views, Components, Base-UI, Assets, Store），显著提升代码的可读性与可维护性",
+      "color": "#cb4f9e"
+    }
+  ]
+}
